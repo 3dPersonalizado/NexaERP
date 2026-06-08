@@ -1,0 +1,8 @@
+{
+  "name": "Lukasfe ERP Core",
+  "description": "Sistema de gestão integrado com 24 módulos operacionais e administrativos.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

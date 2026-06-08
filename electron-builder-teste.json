@@ -1,0 +1,22 @@
+{
+  "appId": "com.lukasfe.erp.teste",
+  "productName": "ERP Teste",
+  "directories": {
+    "output": "release-teste"
+  },
+  "publish": null,
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "asar": true,
+  "asarUnpack": [],
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  },
+  "win": {
+    "target": "nsis"
+  }
+}
